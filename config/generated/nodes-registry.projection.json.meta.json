@@ -1,0 +1,16 @@
+{
+  "artifactSha256": "sha256:cc6f648c8aa1f6d0c9041567af9336c6bd7d80e375d08f61f747e425a0d7d769",
+  "entryCount": 2,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "URISYS_NODES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:3b73c8bc3cf52db611ebb87f90e6b3d7234bfa83d8b71718469ba6bb0d878d86",
+  "source": "config/nodes.registry.policy",
+  "specSha256": "sha256:a3ed8de5f677980a9aa1dc057b3b0df1af0ba8f324f6c2e2dc4343d3b827888f",
+  "target": "config/generated/nodes-registry.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.scope/service-catalog/v1"
+}

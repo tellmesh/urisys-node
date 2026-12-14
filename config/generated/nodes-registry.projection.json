@@ -1,0 +1,44 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:ad4afa707b5b0b1b1c5a71b0491bb21d53b22035755c397dd06ceef5a4cbbcc2",
+      "effects": [
+        "read"
+      ],
+      "id": "lenovo",
+      "name": "lenovo",
+      "source_id": "URISYS_NODES",
+      "source_kind": "soa-service",
+      "source_path": "config/nodes.registry.json",
+      "tags": [
+        "source:urisys-node"
+      ],
+      "uri": "http://192.168.188.201:8790"
+    },
+    {
+      "content_sha256": "sha256:ad4afa707b5b0b1b1c5a71b0491bb21d53b22035755c397dd06ceef5a4cbbcc2",
+      "effects": [
+        "read"
+      ],
+      "id": "slave-01",
+      "name": "slave-01",
+      "source_id": "URISYS_NODES",
+      "source_kind": "soa-service",
+      "source_path": "config/nodes.registry.json",
+      "tags": [
+        "source:urisys-node"
+      ],
+      "uri": "http://127.0.0.1:8790"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "URISYS_NODES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "config/nodes.registry.policy",
+  "spec_sha256": "sha256:a3ed8de5f677980a9aa1dc057b3b0df1af0ba8f324f6c2e2dc4343d3b827888f",
+  "target_schema": "wellmanifest.scope/service-catalog/v1",
+  "ttl": null
+}
